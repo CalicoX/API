@@ -25,6 +25,7 @@ describe("API landing structure (gating)", () => {
       "TrustBand",
       "CoverageBand",
       "Enterprise",
+      "FedExOfficial",
       "DataOperations",
       "AiIntelligence",
       "HowItWorks",
@@ -51,7 +52,8 @@ describe("API landing structure (gating)", () => {
     expect(lp.indexOf("Hero")).toBeLessThan(lp.indexOf("TrustBand"));
     expect(lp.indexOf("TrustBand")).toBeLessThan(lp.indexOf("CoverageBand"));
     expect(lp.indexOf("CoverageBand")).toBeLessThan(lp.indexOf("Enterprise"));
-    expect(lp.indexOf("Enterprise")).toBeLessThan(lp.indexOf("DataOperations"));
+    expect(lp.indexOf("Enterprise")).toBeLessThan(lp.indexOf("FedExOfficial"));
+    expect(lp.indexOf("FedExOfficial")).toBeLessThan(lp.indexOf("DataOperations"));
     expect(lp.indexOf("DataOperations")).toBeLessThan(lp.indexOf("AiIntelligence"));
     expect(lp.indexOf("AiIntelligence")).toBeLessThan(lp.indexOf("HowItWorks"));
     expect(lp.indexOf("HowItWorks")).toBeLessThan(lp.indexOf("UseCases"));
@@ -160,6 +162,16 @@ describe("API landing structure (gating)", () => {
     expect(ent).toMatch(/Enterprise-Grade Performance Assurance/);
     expect(ent).toMatch(/Security \& Global Compliance/);
     expect(ent).toMatch(/Dedicated SLA \& Dedicated Support/);
+    const fedex = read("components/sections/FedExOfficial.jsx");
+    expect(fedex).toMatch(/id=\"fedex-official\"/);
+    expect(fedex).toMatch(/FedEx Official Partner/);
+    expect(fedex).toMatch(/FedEx Official API Data/);
+    expect(fedex).toMatch(/Standard List Price/);
+    expect(fedex).toMatch(/Credits \/ Tracking/);
+    expect(fedex).toMatch(/Near Real-Time Tracking Updates/);
+    expect(fedex).toMatch(/Officially Authorized \& Trusted Data/);
+    expect(fedex).toMatch(/Proactive Exception Alerts/);
+    expect(fedex).toMatch(/Upgraded Proof of Delivery \(POD\)/);
     const ai = read("components/sections/AiIntelligence.jsx");
     expect(ai).toMatch(/id=\"ai-intelligence\"/);
     expect(ai).toMatch(/AI Make Every Tracking Signal/);

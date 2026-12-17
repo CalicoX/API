@@ -5,6 +5,7 @@ import Hero from "./sections/Hero.jsx";
 import TrustBand from "./sections/TrustBand.jsx";
 import CoverageBand from "./sections/CoverageBand.jsx";
 import Enterprise from "./sections/Enterprise.jsx";
+import FedExOfficial from "./sections/FedExOfficial.jsx";
 import DataOperations from "./sections/DataOperations.jsx";
 import AiIntelligence from "./sections/AiIntelligence.jsx";
 import HowItWorks from "./sections/HowItWorks.jsx";
@@ -35,6 +36,7 @@ export default function LandingPage() {
           <TrustBand />
           <CoverageBand />
           <Enterprise />
+          <FedExOfficial />
           <DataOperations />
           <AiIntelligence />
           <HowItWorks />
