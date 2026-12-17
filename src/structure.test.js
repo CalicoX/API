@@ -174,7 +174,11 @@ describe("API landing structure (gating)", () => {
     expect(fedex).toMatch(/Officially Authorized \& Trusted Data/);
     expect(fedex).toMatch(/Proactive Exception Alerts/);
     expect(fedex).toMatch(/Upgraded Proof of Delivery \(POD\)/);
-    expect(read("styles/api-page.css")).not.toMatch(/\.api-fedex-card:hover/);
+    expect(fedex).toMatch(/btn-switch on-dark/);
+    expect(fedex).toMatch(/btn-demo/);
+    const apiCss = read("styles/api-page.css");
+    expect(apiCss).not.toMatch(/\.api-fedex-card:hover/);
+    expect(apiCss).not.toMatch(/\.api-fedex-pricing::before/);
     const ai = read("components/sections/AiIntelligence.jsx");
     expect(ai).toMatch(/id=\"ai-intelligence\"/);
     expect(ai).toMatch(/AI Make Every Tracking Signal/);

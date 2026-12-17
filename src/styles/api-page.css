@@ -8967,26 +8967,14 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 .api-fedex-pricing {
-  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: var(--space-6);
   padding: var(--space-5) var(--space-6);
   border-radius: var(--radius-lg);
-  border: 1px solid rgba(255, 140, 0, 0.28);
+  border: 1px solid rgba(255, 140, 0, 0.24);
   background: linear-gradient(90deg, var(--brand-accent-soft) 0%, #fffaf4 52%, var(--bg-elevated) 100%);
-  overflow: hidden;
-}
-
-.api-fedex-pricing::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  bottom: 0;
-  width: var(--space-1);
-  background: var(--brand-accent);
 }
 
 .api-fedex-rate {
@@ -9084,6 +9072,7 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 .api-fedex-cta {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -9091,11 +9080,48 @@ html.is-reduce-fx .api-ai-shell {
   margin-top: var(--space-5);
   padding: var(--space-6) var(--space-7);
   border-radius: var(--radius-lg);
-  background: linear-gradient(96deg, var(--brand-primary) 0%, var(--api-blue-dark) 56%, var(--api-blue) 100%);
+  background:
+    radial-gradient(46% 120% at 88% 12%, rgba(96, 165, 250, 0.34), rgba(96, 165, 250, 0) 68%),
+    radial-gradient(38% 110% at 14% 100%, rgba(109, 40, 217, 0.32), rgba(109, 40, 217, 0) 70%),
+    linear-gradient(104deg, #0b1942 0%, #102a6e 52%, #1943a8 100%);
   color: var(--text-on-brand);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.api-fedex-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px);
+  background-size: 18px 18px;
+  -webkit-mask-image: radial-gradient(ellipse 72% 95% at 78% 50%, #000 18%, transparent 76%);
+  mask-image: radial-gradient(ellipse 72% 95% at 78% 50%, #000 18%, transparent 76%);
+}
+
+.api-fedex-cta::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  right: -110px;
+  top: 50%;
+  width: 440px;
+  height: 440px;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    0 0 0 46px rgba(255, 255, 255, 0.03),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 0 80px rgba(96, 165, 250, 0.18);
+  pointer-events: none;
 }
 
 .api-fedex-cta-copy {
+  position: relative;
+  z-index: 1;
   min-width: 0;
 }
 
@@ -9117,50 +9143,34 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 .api-fedex-cta-actions {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   gap: var(--space-3);
   flex-shrink: 0;
 }
 
-.api-fedex-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 46px;
-  padding: 0 var(--space-5);
-  border-radius: var(--radius-md);
+.api-fedex-cta-actions .btn-switch {
   font-family: inherit;
-  font-size: clamp(12.5px, calc(11.6px + 0.25vw), 15px);
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: var(--track-body);
-  cursor: pointer;
-  white-space: nowrap;
-  transition:
-    background 0.16s var(--ease),
-    border-color 0.16s var(--ease);
+  min-width: 196px;
 }
 
-.api-fedex-btn--solid {
-  border: 1px solid var(--bg-elevated);
-  background: var(--bg-elevated);
-  color: var(--brand-primary);
-}
-
-.api-fedex-btn--solid:hover {
-  background: var(--brand-primary-soft);
-}
-
-.api-fedex-btn--ghost {
-  border: 1px solid rgba(255, 255, 255, 0.36);
-  background: rgba(255, 255, 255, 0.12);
+.api-fedex-btn-secondary {
+  font-family: inherit;
+  border-width: 1px;
+  border-color: rgba(255, 255, 255, 0.34);
+  background: rgba(255, 255, 255, 0.08);
   color: var(--text-on-brand);
+  white-space: nowrap;
+  cursor: pointer;
 }
 
-.api-fedex-btn--ghost:hover {
-  background: rgba(255, 255, 255, 0.2);
+.api-fedex-btn-secondary:hover {
+  filter: none;
+  background: rgba(255, 255, 255, 0.16);
   border-color: rgba(255, 255, 255, 0.56);
+  color: var(--text-on-brand);
 }
 
 @media (max-width: 1024px) {
@@ -9243,9 +9253,9 @@ html.is-reduce-fx .api-ai-shell {
     gap: var(--space-3);
   }
 
-  .api-fedex-btn {
-    flex: 1 1 130px;
-    min-height: 44px;
-    padding: 0 18px;
+  .api-fedex-cta-actions .btn-switch,
+  .api-fedex-cta-actions .btn-demo {
+    flex: 1 1 160px;
+    min-width: 0;
   }
 }

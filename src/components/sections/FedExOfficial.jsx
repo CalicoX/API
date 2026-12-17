@@ -188,10 +188,24 @@ export default function FedExOfficial() {
             </p>
           </div>
           <div className="api-fedex-cta-actions">
-            <button type="button" className="api-fedex-btn api-fedex-btn--solid">
-              Contact Support
+            <button type="button" className="btn-switch on-dark">
+              <span className="btn-switch-knob" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="5" cy="12" r="1.4" fill="currentColor" opacity="0.35" />
+                  <circle cx="8.2" cy="12" r="1.5" fill="currentColor" opacity="0.55" />
+                  <circle cx="11.5" cy="12" r="1.6" fill="currentColor" opacity="0.8" />
+                  <path
+                    d="M13 7.5L18.5 12 13 16.5"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </span>
+              <span className="btn-switch-label">Contact Support</span>
             </button>
-            <button type="button" className="api-fedex-btn api-fedex-btn--ghost">
+            <button type="button" className="btn-demo api-fedex-btn-secondary">
               Contact Sales
             </button>
           </div>
