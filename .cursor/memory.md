@@ -14,8 +14,8 @@ Agent 开场必读；有新决策就改这一页。下面「日志」由 stop ho
 
 ## 决策
 
-- **新增 FedEx 官方合作模块 + Enterprise 标题一行显示（2026-12-17 Park）**：
-  1. `Enterprise` 下方（`DataOperations` 上方）新增 `FedExOfficial.jsx`（`#fedex-official`，`.api-fedex`），按截图翻译为全英文与 API 落地页对齐：紫色渐变胶囊 `FedEx Official Partner`、标题 `FedEx Official API Data · Upgraded Logistics Visibility`、副标题、左橙竖条刊例价横幅（`Standard List Price 5 Credits / Tracking`）、01–04 2×2 白卡（浅紫序号块）、底部深蓝渐变横幅（`Contact Support` / `Contact Sales` 样式占位）。响应式只用 1024/768/640 三档（≤768 价格条与蓝横幅堆叠，≤640 卡片单列）。忽略截图左下角跑马灯提示与页面已有底部 Dock。
+- **新增 FedEx 官方合作模块 + Enterprise 标题一行显示（2026-12-17 Park 两轮）**：
+  1. `Enterprise` 下方（`DataOperations` 上方）新增 `FedExOfficial.jsx`（`#fedex-official`，`.api-fedex`），按截图翻译为全英文与 API 落地页对齐：顶部紫色渐变联名胶囊改为 `FedEx × 17TRACK` logo lockup（官方双色矢量 FedEx 白+橙 + Park 提供的 17TRACK 橙+白 SVG）、`.api-h2` 标题、`.api-lead` 副标题、左橙竖条刊例价横幅（`Standard List Price 5 Credits / Tracking`）、01–04 2×2 白卡（浅紫序号块，**无 hover 投影/位移**）、底部深蓝渐变横幅（`Contact Support` / `Contact Sales` 样式占位）。样式全面复用系统变量（`--bg-page`/`--bg-elevated`/`--border-default`/`--brand-primary`/`--brand-accent`/`--fs-*`/`--track-*`/`--radius-*`/`--space-*`），响应式只用 1024/768/640 三档。
   2. `Enterprise-Grade Shipment Tracking Solution` 标题一行显示：`.api-ent-head` 与 `.api-ent-head .api-h2` 去掉 `max-width: 760px` / `18em` 限制（改 `none`），桌面/平板自然单行、手机正常折行。structure.test 同步 28/28 过。
 
 - **CoverageBand 文案换成 tracking 五组（2026-09-22 Park）**：地球和标题 Top Global Carriers Coverage 不动。五组从 4,000+ / 9+30 / 99.9% Tracking Accuracy / 95%+ Carrier Recognition / 99.9% SLA 换成 **3,500+ Carriers Worldwide、230+ Countries and Regions、33+ Languages、22M+ Daily Tracking Requests、16 years Industry Expertise**（与 tracking-react CoverageBand 一致）。Hero / Enterprise / Data Ops / 底 CTA 里的 4,000+ 不动。structure.test 同步。1440 / 768 / 390 标签都一行、不出框。

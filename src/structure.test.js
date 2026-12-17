@@ -164,7 +164,9 @@ describe("API landing structure (gating)", () => {
     expect(ent).toMatch(/Dedicated SLA \& Dedicated Support/);
     const fedex = read("components/sections/FedExOfficial.jsx");
     expect(fedex).toMatch(/id=\"fedex-official\"/);
-    expect(fedex).toMatch(/FedEx Official Partner/);
+    expect(fedex).toMatch(/api-fedex-lockup/);
+    expect(fedex).toMatch(/FedExLogo/);
+    expect(fedex).toMatch(/Logo17Track/);
     expect(fedex).toMatch(/FedEx Official API Data/);
     expect(fedex).toMatch(/Standard List Price/);
     expect(fedex).toMatch(/Credits \/ Tracking/);
@@ -172,6 +174,7 @@ describe("API landing structure (gating)", () => {
     expect(fedex).toMatch(/Officially Authorized \& Trusted Data/);
     expect(fedex).toMatch(/Proactive Exception Alerts/);
     expect(fedex).toMatch(/Upgraded Proof of Delivery \(POD\)/);
+    expect(read("styles/api-page.css")).not.toMatch(/\.api-fedex-card:hover/);
     const ai = read("components/sections/AiIntelligence.jsx");
     expect(ai).toMatch(/id=\"ai-intelligence\"/);
     expect(ai).toMatch(/AI Make Every Tracking Signal/);
