@@ -9537,12 +9537,18 @@ html.is-reduce-fx .api-ai-shell {
   }
 
   .api-fedex-card-primary::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
     left: 50%;
-    top: 70%;
-    width: 78%;
+    top: 82%;
+    width: 88%;
     aspect-ratio: 1 / 1;
-    height: auto;
     transform: translate(-50%, -50%);
+    border: 3px solid rgba(91, 79, 255, 0.16);
+    border-radius: 50%;
+    box-shadow: 0 0 0 24px rgba(74, 144, 255, 0.09), 0 0 0 48px rgba(126, 63, 255, 0.065);
+    pointer-events: none;
   }
 
   .api-fedex-flow-wrap {
@@ -9551,10 +9557,7 @@ html.is-reduce-fx .api-ai-shell {
   }
 
   .api-fedex-flow-wrap::before {
-    left: 50%;
-    top: 78%;
-    width: min(86vw, 430px);
-    transform: translate(-50%, -50%);
+    display: none;
   }
 
   .api-fedex-flow {
