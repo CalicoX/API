@@ -9143,10 +9143,10 @@ html.is-reduce-fx .api-ai-shell {
   content: "";
   position: absolute;
   z-index: -1;
-  left: -8%;
-  top: -22%;
-  width: 66%;
-  height: 144%;
+  left: -12%;
+  top: -18%;
+  width: 56%;
+  height: 136%;
   border-radius: 50%;
   border: 1px solid rgba(91, 79, 255, 0.1);
   box-shadow: 0 0 0 34px rgba(74, 144, 255, 0.045), 0 0 0 70px rgba(126, 63, 255, 0.03);
