@@ -9645,3 +9645,37 @@ html.is-reduce-fx .api-ai-shell {
     min-width: 0;
   }
 }
+
+@media (max-width: 360px) {
+  .api-fedex-card-primary {
+    padding-inline: 12px;
+  }
+
+  .api-fedex-flow {
+    width: 100%;
+    gap: 2px;
+  }
+
+  .api-fedex-flow-node {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    min-height: 92px;
+    padding: 10px 4px;
+    border-radius: 16px;
+  }
+
+  .api-fedex-flow-node strong {
+    font-size: 13px;
+  }
+
+  .api-fedex-flow-node span {
+    font-size: 11px;
+  }
+
+  .api-fedex-flow-arrow {
+    flex: 0 0 28px;
+    justify-content: center;
+    font-size: 22px;
+  }
+}
