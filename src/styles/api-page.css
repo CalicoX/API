@@ -9143,10 +9143,12 @@ html.is-reduce-fx .api-ai-shell {
   content: "";
   position: absolute;
   z-index: -1;
-  left: -12%;
-  top: -18%;
-  width: 56%;
-  height: 136%;
+  left: -8%;
+  top: 50%;
+  width: min(52%, 520px);
+  aspect-ratio: 1 / 1;
+  height: auto;
+  transform: translateY(-50%);
   border-radius: 50%;
   border: 1px solid rgba(91, 79, 255, 0.1);
   box-shadow: 0 0 0 34px rgba(74, 144, 255, 0.045), 0 0 0 70px rgba(126, 63, 255, 0.03);
@@ -9527,9 +9529,10 @@ html.is-reduce-fx .api-ai-shell {
 
   .api-fedex-card-primary::after {
     left: 50%;
-    top: 42%;
-    width: 92%;
-    height: 112%;
+    top: 58%;
+    width: 88%;
+    aspect-ratio: 1 / 1;
+    height: auto;
     transform: translate(-50%, -50%);
   }
 
