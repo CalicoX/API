@@ -9396,8 +9396,13 @@ html.is-reduce-fx .api-ai-shell {
   .api-fedex-card-primary {
     display: flex;
     flex-direction: column;
-    align-items: stretch;
+    align-items: center;
     gap: 20px;
+    text-align: center;
+  }
+
+  .api-fedex-card-primary .api-fedex-card-body {
+    width: 100%;
   }
 
   .api-fedex-flow {
@@ -9420,6 +9425,7 @@ html.is-reduce-fx .api-ai-shell {
 
   .api-fedex-benefits > div {
     padding: 0;
+    text-align: center;
   }
 
   .api-fedex-benefits > div + div {
