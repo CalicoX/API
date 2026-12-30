@@ -9096,13 +9096,13 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 .api-fedex-flow-node strong {
-  font-size: clamp(13px, 1.25vw, 18px);
+  font-size: clamp(16px, 1.55vw, 22px);
   line-height: 1.15;
   color: #fff;
 }
 
 .api-fedex-flow-node span {
-  font-size: clamp(10px, .9vw, 12px);
+  font-size: clamp(13px, 1.05vw, 16px);
   color: rgba(255,255,255,.82);
 }
 
