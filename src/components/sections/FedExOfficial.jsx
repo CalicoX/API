@@ -174,7 +174,9 @@ export default function FedExOfficial() {
                     <strong>Scheduled Polling</strong>
                     <span>Hourly checks</span>
                   </div>
-                  <span className="api-fedex-flow-arrow">›››</span>
+                  <span className="api-fedex-flow-arrow" aria-hidden="true">
+                    <i>›</i><i>›</i><i>›</i>
+                  </span>
                   <div className="api-fedex-flow-node api-fedex-flow-node-live">
                     <strong>Real-Time Push</strong>
                     <span>FedEx data updates</span>
