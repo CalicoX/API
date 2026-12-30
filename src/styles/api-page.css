@@ -9142,28 +9142,6 @@ html.is-reduce-fx .api-ai-shell {
   animation-delay: 0.36s;
 }
 
-.api-fedex-flow-node {
-  animation: api-fedex-node-reveal 2.7s ease-in-out infinite;
-}
-
-.api-fedex-flow-node-live {
-  animation-delay: 0.9s;
-}
-
-@keyframes api-fedex-node-reveal {
-  0%, 18% {
-    opacity: 0.18;
-    transform: scale(0.82);
-  }
-  30%, 82% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  100% {
-    opacity: 0.18;
-    transform: scale(0.82);
-  }
-}
 
 @keyframes api-fedex-arrow-step {
   0%, 28% {
@@ -9432,9 +9410,7 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .api-fedex-flow-arrow i,
-  .api-fedex-flow-node,
-  .api-fedex-flow-node-live {
+  .api-fedex-flow-arrow i {
     animation: none;
     opacity: 1;
     transform: none;
