@@ -9034,6 +9034,45 @@ html.is-reduce-fx .api-ai-shell {
   border: 1px solid var(--border-default);
 }
 
+.api-fedex-card-01 {
+  grid-column: 1 / -1;
+  padding: clamp(32px, 4vw, 52px) clamp(28px, 4vw, 56px);
+  border-color: rgba(37, 99, 235, 0.42);
+  background:
+    radial-gradient(80% 150% at 100% 0%, rgba(96, 165, 250, 0.18), transparent 70%),
+    linear-gradient(135deg, #f8fbff 0%, #ffffff 58%, #f2f7ff 100%);
+  box-shadow: 0 18px 48px rgba(37, 99, 235, 0.1);
+}
+
+.api-fedex-card-01 .api-fedex-num {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: #fff;
+}
+
+.api-fedex-card-01 h3 {
+  font-size: clamp(21px, calc(18px + 0.65vw), 30px);
+}
+
+.api-fedex-card-01 p {
+  max-width: 68ch;
+  font-size: clamp(14px, calc(12.8px + 0.28vw), 17px);
+}
+
+.api-fedex-card-03,
+.api-fedex-card-04 {
+  opacity: 0.62;
+  background: #fbfcfe;
+  border-color: rgba(148, 163, 184, 0.28);
+}
+
+.api-fedex-card-03 .api-fedex-num,
+.api-fedex-card-04 .api-fedex-num {
+  background: rgba(148, 163, 184, 0.1);
+  color: #64748b;
+}
+
 .api-fedex-num {
   display: inline-flex;
   align-items: center;
@@ -9208,6 +9247,11 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 @media (max-width: 640px) {
+  .api-fedex-card-01 {
+    grid-column: auto;
+    padding: 24px 18px;
+  }
+
   .api-fedex-lockup {
     gap: 10px;
     padding: 8px 18px;

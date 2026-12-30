@@ -5,11 +5,6 @@ const HIGHLIGHTS = [
     body: "Powered by FedEx official data push, upgrade from hourly polling to near real-time proactive status notifications—keeping customers informed and reducing repeat inquiries.",
   },
   {
-    num: "02",
-    title: "Officially Authorized & Trusted Data",
-    body: "As one of FedEx's largest officially authorized and compliant partners, 17TRACK guarantees compliant data sourcing with higher accuracy and reliability for trusted logistics visibility.",
-  },
-  {
     num: "03",
     title: "Proactive Exception Alerts",
     body: "Proactively monitor transit exceptions, delivery delays, and Estimated Delivery Date (EDD) changes with timely push alerts, enabling teams to intervene early and communicate proactively.",
@@ -167,7 +162,7 @@ export default function FedExOfficial() {
 
         <ul className="api-fedex-grid">
           {HIGHLIGHTS.map((item) => (
-            <li className="api-fedex-card" key={item.num}>
+            <li className={`api-fedex-card api-fedex-card-${item.num}`} key={item.num}>
               <span className="api-fedex-num" aria-hidden="true">
                 {item.num}
               </span>

@@ -240,6 +240,9 @@ Agent 开场必读；有新决策就改这一页。下面「日志」由 stop ho
 - TrustBand（2026-08-26 Park 用 Tracking 模块替换，随后加大圈出的标）：**12 家静态两排各 6**，跟 Tracking 同一套 logo。不要 Shopify / SHEIN / Temu。不要跑马灯。产品原文不改。默认 18px；AliExpress/Baleaf 22；Cainiao/eufy 26；SHARGE/totwoo/Vaporesso/GOELIA 24。行距 36、列距 **72**。灰度 0.62；eufy 单独 opacity 0.88（蓝标灰化会偏浅）。禁止 brightness(0)。
 - 流体字号（2026-08-27 Park「移动端字有点大」）：**全站页面文字随视宽连续缩小、触底 12px，API / tracking-react / returns 三站同参**。公式 `clamp(M, calc(A + B·vw), D)`：锚点 1360→桌面现值 D 不变、360→M=`max(12, min(原最深媒体覆盖@360, 0.82×D))`；根 token `--fs-display/-h2/-h3/-lead/-body` 全部曲线化（var 引用处自动生效），≤1024/768/480 里的字号硬切覆盖已删（15/14px 钉死不再有）。`structure.test.js` 的 `.api-h2/.api-lead` 断言同步了新曲线。**不动**：插图/mock 内部小字（井内 UI 碎片 8–11px、`.mock-/.ogl-/.hero-ogl/` 等）、相对单位 em、本来就 <12px 的真实小注（表单 `.opt/.api-form-agree`、eyebrow 11px）。以后新增文字直接用 `var(--fs-*)` 或同款 clamp 模板，**别再往媒体查询里写 font-size 覆盖**（会回到跳变）。坑：批量改字号时按「整串选择器前缀」匹配会漏（`.api-page .bottom-cta h2` 这类长前缀），按「末段标签」匹配又会误伤 mock 的 h2/h3——两层都要查。
 
+
+- 2026-12-17 FedEx 区块按 Park 标注调整：删除「02 Officially Authorized & Trusted Data」卡，保留产品原文文件但不再渲染；「01 Near Real-Time Tracking Updates」改为整行主卡，蓝紫渐变和更大间距强化展示；「03 Proactive Exception Alerts」与「04 Upgraded Proof of Delivery (POD)」保留文案但降低透明度、边框和背景对比，作为辅助信息。
+
 ## 未完成
 
 - 2026-08-14 先停在这里。

@@ -171,7 +171,6 @@ describe("API landing structure (gating)", () => {
     expect(fedex).toMatch(/Standard List Price/);
     expect(fedex).toMatch(/Credits \/ Tracking/);
     expect(fedex).toMatch(/Near Real-Time Tracking Updates/);
-    expect(fedex).toMatch(/Officially Authorized \& Trusted Data/);
     expect(fedex).toMatch(/Proactive Exception Alerts/);
     expect(fedex).toMatch(/Upgraded Proof of Delivery \(POD\)/);
     expect(fedex).toMatch(/btn-switch on-dark/);
