@@ -9121,17 +9121,48 @@ html.is-reduce-fx .api-ai-shell {
   letter-spacing: -0.16em;
   line-height: 1;
   text-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
-  animation: api-fedex-arrow-flow 1.8s ease-in-out infinite;
+  animation: api-fedex-arrow-reveal 2.7s ease-in-out infinite;
 }
 
-@keyframes api-fedex-arrow-flow {
-  0%, 100% {
-    opacity: 0.58;
-    transform: translateX(-5px);
+.api-fedex-flow-node {
+  animation: api-fedex-node-reveal 2.7s ease-in-out infinite;
+}
+
+.api-fedex-flow-node-live {
+  animation-delay: 0.9s;
+}
+
+.api-fedex-flow-arrow {
+  animation-delay: 0.45s;
+}
+
+@keyframes api-fedex-node-reveal {
+  0%, 18% {
+    opacity: 0.18;
+    transform: scale(0.82);
   }
-  50% {
+  30%, 82% {
     opacity: 1;
-    transform: translateX(5px);
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0.18;
+    transform: scale(0.82);
+  }
+}
+
+@keyframes api-fedex-arrow-reveal {
+  0%, 30% {
+    opacity: 0.08;
+    transform: scaleX(0.5);
+  }
+  42%, 82% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+  100% {
+    opacity: 0.08;
+    transform: scaleX(0.5);
   }
 }
 
@@ -9387,8 +9418,12 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .api-fedex-flow-arrow {
+  .api-fedex-flow-arrow,
+  .api-fedex-flow-node,
+  .api-fedex-flow-node-live {
     animation: none;
+    opacity: 1;
+    transform: none;
   }
 }
 
