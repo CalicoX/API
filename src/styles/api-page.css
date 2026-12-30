@@ -6919,6 +6919,40 @@ html.is-reduce-fx .api-s5::after {
 /* =========================================================
    Responsive
    ========================================================= */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .api-s1-grid {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: 24px;
+  }
+
+  .api-form-card {
+    padding: 20px 18px 18px;
+    border-radius: 16px;
+  }
+
+  .api-form-head {
+    margin-bottom: 14px;
+  }
+
+  .api-form-grid {
+    gap: 11px 10px;
+  }
+
+  .api-field {
+    gap: 4px;
+  }
+
+  .api-field label {
+    font-size: 11px;
+  }
+
+  .api-field input,
+  .api-field select,
+  .api-field textarea {
+    min-height: 38px;
+  }
+}
+
 @media (max-width: 1024px) {
   /* 6 列栅格只给 769-1024（下方 768 块的两列会被 span 规则污染成整行一个），
      见文件末尾的范围块 */
