@@ -9192,7 +9192,7 @@ html.is-reduce-fx .api-ai-shell {
   gap: 0;
   margin-top: 26px;
   padding-top: 20px;
-  border-top: 1px solid rgba(51, 65, 85, 0.28);
+  border-top: 1px solid rgba(51, 65, 85, 0.14);
 }
 
 .api-fedex-benefits > div {
@@ -9203,7 +9203,7 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 .api-fedex-benefits > div + div {
-  border-left: 1px solid rgba(51, 65, 85, 0.28);
+  border-left: 1px solid rgba(51, 65, 85, 0.14);
 }
 
 .api-fedex-benefits strong {
