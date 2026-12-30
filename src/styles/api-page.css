@@ -8518,12 +8518,31 @@ html.is-reduce-fx .api-ai-shell {
   }
 
   .api-ent-card {
+    display: grid;
+    grid-template-columns: 58px minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    column-gap: 18px;
+    align-items: center;
     height: auto;
     min-height: 0;
+    padding: 22px 20px;
+  }
+
+  .api-ent-card .api-ent-ico {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    margin: 0;
   }
 
   .api-ent-card h3 {
+    grid-column: 2;
+    grid-row: 1;
     min-height: 0;
+  }
+
+  .api-ent-card p {
+    grid-column: 2;
+    grid-row: 2;
   }
 
   .api-ai {
