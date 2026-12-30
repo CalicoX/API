@@ -6228,8 +6228,8 @@ html.is-reduce-fx .api-s5::after {
 }
 
 .api-plans {
-  display: flex;
-  flex-wrap: nowrap;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: clamp(16px, 1.5vw, 24px);
   align-items: stretch;
   margin: 0;
@@ -6239,6 +6239,7 @@ html.is-reduce-fx .api-s5::after {
 
 .api-plan-card {
   position: relative;
+  width: 100%;
   display: flex;
   flex-direction: column;
   flex: 1 1 0;
@@ -6795,7 +6796,10 @@ html.is-reduce-fx .api-s5::after {
 }
 
 @media (max-width: 1024px) {
-  /* pricing 桌面五行；单列/两列降到 ≤768 */
+  .api-plans {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .api-plan-name {
     font-size: 20px;
     line-height: 30px;
@@ -6817,8 +6821,8 @@ html.is-reduce-fx .api-s5::after {
   }
 
   .api-plans {
-    display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
   }
 
   .api-plan-card {
