@@ -6204,14 +6204,14 @@ html.is-reduce-fx .api-s5::after {
    ========================================================= */
 .api-land {
   position: relative;
-  padding: 100px 0 88px;
+  padding: clamp(72px, 7vw, 96px) 0 80px;
   background: #fff;
   color: var(--api-ink);
 }
 
 .api-land-head {
   text-align: center;
-  margin: 0 auto var(--sec-head-gap, 40px);
+  margin: 0 auto clamp(40px, 4vw, 64px);
 }
 
 .api-land-head .api-h2 {
@@ -6230,10 +6230,10 @@ html.is-reduce-fx .api-s5::after {
 .api-plans {
   display: flex;
   flex-wrap: nowrap;
-  gap: 24px;
+  gap: clamp(16px, 1.5vw, 24px);
   align-items: stretch;
   margin: 0;
-  padding: 16px 0;
+  padding: 0;
   list-style: none;
 }
 
@@ -6242,10 +6242,10 @@ html.is-reduce-fx .api-s5::after {
   display: flex;
   flex-direction: column;
   flex: 1 1 0;
-  gap: 32px;
+  gap: 24px;
   min-width: 0;
   height: 272px;
-  padding: 20px;
+  padding: 24px;
   border: 1px solid #e0e0e0;
   border-radius: 15px;
   background: #fff;
@@ -6256,7 +6256,7 @@ html.is-reduce-fx .api-s5::after {
 }
 
 .api-plan-name {
-  font-size: 24px;
+  font-size: clamp(22px, 1.7vw, 28px);
   font-weight: 600;
   line-height: 37px;
   letter-spacing: 0;
@@ -6286,7 +6286,7 @@ html.is-reduce-fx .api-s5::after {
 .api-plan-pricebox {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 6px;
   min-width: 0;
 }
 
@@ -6299,8 +6299,8 @@ html.is-reduce-fx .api-s5::after {
 }
 
 .api-plan-price {
-  margin: 0 0 8px;
-  font-size: 36px;
+  margin: 0;
+  font-size: clamp(32px, 2.5vw, 40px);
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 44px;
@@ -6309,9 +6309,10 @@ html.is-reduce-fx .api-s5::after {
 }
 
 .api-plan-quota {
-  font-size: 16px;
+  margin-top: auto;
+  font-size: clamp(15px, 1.2vw, 18px);
   font-weight: 500;
-  line-height: 20px;
+  line-height: 1.35;
   color: #424242;
 }
 
@@ -6324,17 +6325,18 @@ html.is-reduce-fx .api-s5::after {
 
 .api-plan-qr {
   display: block;
-  width: 128px;
-  height: 128px;
+  width: 116px;
+  height: 116px;
   margin: 0 auto;
   object-fit: contain;
 }
 
 .api-plan-note {
   margin: 0;
+  max-width: 180px;
   font-size: 14px;
   font-weight: 400;
-  line-height: 21px;
+  line-height: 1.5;
   color: #757575;
 }
 
