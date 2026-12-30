@@ -9139,27 +9139,36 @@ html.is-reduce-fx .api-ai-shell {
   }
 }
 
-.api-fedex-card-primary::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  left: -7%;
-  top: 50%;
-  width: min(calc(44% - 16px), 440px);
-  aspect-ratio: 1 / 1;
-  height: auto;
-  transform: translateY(-50%);
-  border-radius: 50%;
-  border: 1px solid rgba(91, 79, 255, 0.1);
-  box-shadow: 0 0 0 22px rgba(74, 144, 255, 0.045), 0 0 0 44px rgba(126, 63, 255, 0.03);
-  pointer-events: none;
-}
 
  .api-fedex-card-primary .api-fedex-num {
   width: 52px;
   height: 52px;
   background: linear-gradient(135deg, #2563eb, #7c3aed);
   color: #fff;
+}
+
+.api-fedex-flow-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 100%;
+  isolation: isolate;
+}
+
+.api-fedex-flow-wrap::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 50%;
+  top: 50%;
+  width: min(100%, 460px);
+  aspect-ratio: 1 / 1;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(91, 79, 255, 0.1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 12px rgba(74, 144, 255, 0.045), 0 0 0 24px rgba(126, 63, 255, 0.03);
+  pointer-events: none;
 }
 
 .api-fedex-flow {
@@ -9533,6 +9542,18 @@ html.is-reduce-fx .api-ai-shell {
     width: 78%;
     aspect-ratio: 1 / 1;
     height: auto;
+    transform: translate(-50%, -50%);
+  }
+
+  .api-fedex-flow-wrap {
+    width: 100%;
+    min-height: 220px;
+  }
+
+  .api-fedex-flow-wrap::before {
+    left: 50%;
+    top: 78%;
+    width: min(86vw, 430px);
     transform: translate(-50%, -50%);
   }
 

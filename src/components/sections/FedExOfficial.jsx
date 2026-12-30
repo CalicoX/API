@@ -169,17 +169,19 @@ export default function FedExOfficial() {
                 </span>
               )}
               {index === 0 && (
-                <div className="api-fedex-flow" aria-hidden="true">
-                  <div className="api-fedex-flow-node api-fedex-flow-node-muted">
+                <div className="api-fedex-flow-wrap">
+                  <div className="api-fedex-flow" aria-hidden="true">
+                    <div className="api-fedex-flow-node api-fedex-flow-node-muted">
                     <strong>Scheduled Polling</strong>
                     <span>Hourly checks</span>
                   </div>
                   <span className="api-fedex-flow-arrow" aria-hidden="true">
                     <i>›</i><i>›</i><i>›</i>
                   </span>
-                  <div className="api-fedex-flow-node api-fedex-flow-node-live">
-                    <strong>Real-Time Push</strong>
-                    <span>FedEx data updates</span>
+                    <div className="api-fedex-flow-node api-fedex-flow-node-live">
+                      <strong>Real-Time Push</strong>
+                      <span>FedEx data updates</span>
+                    </div>
                   </div>
                 </div>
               )}
