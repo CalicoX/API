@@ -9143,15 +9143,15 @@ html.is-reduce-fx .api-ai-shell {
   content: "";
   position: absolute;
   z-index: -1;
-  left: -4%;
+  left: -7%;
   top: 50%;
-  width: min(calc(52.5% - 20px), 520px);
+  width: min(calc(44% - 16px), 440px);
   aspect-ratio: 1 / 1;
   height: auto;
   transform: translateY(-50%);
   border-radius: 50%;
   border: 1px solid rgba(91, 79, 255, 0.1);
-  box-shadow: 0 0 0 34px rgba(74, 144, 255, 0.045), 0 0 0 70px rgba(126, 63, 255, 0.03);
+  box-shadow: 0 0 0 22px rgba(74, 144, 255, 0.045), 0 0 0 44px rgba(126, 63, 255, 0.03);
   pointer-events: none;
 }
 
