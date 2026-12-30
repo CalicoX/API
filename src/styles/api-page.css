@@ -9160,14 +9160,14 @@ html.is-reduce-fx .api-ai-shell {
   content: "";
   position: absolute;
   z-index: -1;
-  left: 42%;
+  left: -10%;
   top: 50%;
-  width: min(100%, 460px);
+  width: min(92%, 420px);
   aspect-ratio: 1 / 1;
   transform: translate(-50%, -50%);
   border: 3px solid rgba(91, 79, 255, 0.16);
   border-radius: 50%;
-  box-shadow: 0 0 0 18px rgba(74, 144, 255, 0.06), 0 0 0 36px rgba(126, 63, 255, 0.04);
+  box-shadow: 0 0 0 24px rgba(74, 144, 255, 0.09), 0 0 0 48px rgba(126, 63, 255, 0.065);
   pointer-events: none;
 }
 
