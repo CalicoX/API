@@ -245,6 +245,8 @@ Agent 开场必读；有新决策就改这一页。下面「日志」由 stop ho
 
 - 2026-12-17 FedEx CTA：Contact Support 改为 17TRACK 橙色实心主按钮，使用橙色渐变和原 btn-switch 的白色圆形箭头舱，保留 Contact Sales 为次要描边按钮。
 
+- 2026-12-17 FedEx 主卡参考图构图：主卡去掉序号显示，下面两张卡序号改为 01 / 02，三张内容均保持正常可读状态；主卡加入 Scheduled Polling → Real-Time Push 双圆节点、箭头和底部双列价值说明，英文产品文案保持不变。
+
 ## 未完成
 
 - 2026-08-14 先停在这里。

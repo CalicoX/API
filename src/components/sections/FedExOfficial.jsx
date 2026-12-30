@@ -5,12 +5,12 @@ const HIGHLIGHTS = [
     body: "Powered by FedEx official data push, upgrade from hourly polling to near real-time proactive status notifications—keeping customers informed and reducing repeat inquiries.",
   },
   {
-    num: "03",
+    num: "01",
     title: "Proactive Exception Alerts",
     body: "Proactively monitor transit exceptions, delivery delays, and Estimated Delivery Date (EDD) changes with timely push alerts, enabling teams to intervene early and communicate proactively.",
   },
   {
-    num: "04",
+    num: "02",
     title: "Upgraded Proof of Delivery (POD)",
     body: "Access enhanced Proof of Delivery (POD) including delivery photos, with GPS location verification on eligible parcels—bringing full delivery transparency for verification and dispute resolution.",
   },
@@ -161,14 +161,35 @@ export default function FedExOfficial() {
         </div>
 
         <ul className="api-fedex-grid">
-          {HIGHLIGHTS.map((item) => (
-            <li className={`api-fedex-card api-fedex-card-${item.num}`} key={item.num}>
-              <span className="api-fedex-num" aria-hidden="true">
-                {item.num}
-              </span>
+          {HIGHLIGHTS.map((item, index) => (
+            <li className={`api-fedex-card ${index === 0 ? "api-fedex-card-primary" : "api-fedex-card-support"}`} key={`${item.num}-${item.title}`}>
+              {index > 0 && (
+                <span className="api-fedex-num" aria-hidden="true">
+                  {item.num}
+                </span>
+              )}
+              {index === 0 && (
+                <div className="api-fedex-flow" aria-hidden="true">
+                  <div className="api-fedex-flow-node api-fedex-flow-node-muted">
+                    <strong>Scheduled Polling</strong>
+                    <span>Hourly checks</span>
+                  </div>
+                  <span className="api-fedex-flow-arrow">›››</span>
+                  <div className="api-fedex-flow-node api-fedex-flow-node-live">
+                    <strong>Real-Time Push</strong>
+                    <span>FedEx data updates</span>
+                  </div>
+                </div>
+              )}
               <div className="api-fedex-card-body">
                 <h3>{item.title}</h3>
                 <p>{item.body}</p>
+                {index === 0 && (
+                  <div className="api-fedex-benefits" aria-hidden="true">
+                    <div><strong>Earlier visibility</strong><span>Reduce support pressure</span></div>
+                    <div><strong>Faster customer updates</strong><span>Improve post-purchase experience</span></div>
+                  </div>
+                )}
               </div>
             </li>
           ))}

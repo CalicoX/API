@@ -9034,7 +9034,7 @@ html.is-reduce-fx .api-ai-shell {
   border: 1px solid var(--border-default);
 }
 
-.api-fedex-card-01 {
+.api-fedex-card-primary {
   grid-column: 1 / -1;
   padding: clamp(32px, 4vw, 52px) clamp(28px, 4vw, 56px);
   position: relative;
@@ -9048,7 +9048,7 @@ html.is-reduce-fx .api-ai-shell {
   box-shadow: 0 18px 48px rgba(37, 99, 235, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.9);
 }
 
-.api-fedex-card-01::after {
+.api-fedex-card-primary::after {
   content: "";
   position: absolute;
   z-index: -1;
@@ -9063,33 +9063,110 @@ html.is-reduce-fx .api-ai-shell {
   pointer-events: none;
 }
 
-.api-fedex-card-01 .api-fedex-num {
+ .api-fedex-card-primary .api-fedex-num {
   width: 52px;
   height: 52px;
   background: linear-gradient(135deg, #2563eb, #7c3aed);
   color: #fff;
 }
 
-.api-fedex-card-01 h3 {
+.api-fedex-flow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 3vw, 44px);
+  width: 100%;
+  margin: 0 0 30px;
+  padding: 4px 0 8px;
+}
+
+.api-fedex-flow-node {
+  display: grid;
+  place-items: center;
+  width: clamp(116px, 13vw, 168px);
+  aspect-ratio: 1;
+  padding: 16px;
+  border-radius: 50%;
+  text-align: center;
+  box-shadow: 0 10px 26px rgba(24, 48, 100, 0.12), inset 0 1px 0 rgba(255,255,255,.58);
+}
+
+.api-fedex-flow-node strong {
+  font-size: clamp(13px, 1.25vw, 18px);
+  line-height: 1.15;
+  color: #fff;
+}
+
+.api-fedex-flow-node span {
+  font-size: clamp(10px, .9vw, 12px);
+  color: rgba(255,255,255,.82);
+}
+
+.api-fedex-flow-node-muted {
+  background: linear-gradient(145deg, #8a8d94, #30343b);
+}
+
+.api-fedex-flow-node-live {
+  background: linear-gradient(110deg, #8b3dff 0%, #4f7cff 46%, #18c5e9 100%);
+}
+
+.api-fedex-flow-arrow {
+  color: #58a8f8;
+  font-size: clamp(30px, 4vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.16em;
+  line-height: 1;
+  text-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+.api-fedex-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(51, 65, 85, 0.28);
+}
+
+.api-fedex-benefits > div {
+  display: grid;
+  gap: 5px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.api-fedex-benefits > div + div {
+  border-left: 1px solid rgba(51, 65, 85, 0.28);
+}
+
+.api-fedex-benefits strong {
+  font-size: var(--fs-body);
+  color: var(--api-ink);
+}
+
+.api-fedex-benefits span {
+  font-size: var(--fs-small);
+  color: var(--api-muted);
+}
+
+.api-fedex-card-primary h3 {
   font-size: clamp(21px, calc(18px + 0.65vw), 30px);
 }
 
-.api-fedex-card-01 p {
+.api-fedex-card-primary p {
   max-width: 68ch;
   font-size: clamp(14px, calc(12.8px + 0.28vw), 17px);
 }
 
-.api-fedex-card-03,
-.api-fedex-card-04 {
-  opacity: 0.62;
-  background: #fbfcfe;
-  border-color: rgba(148, 163, 184, 0.28);
+.api-fedex-card-support {
+  background: var(--bg-elevated);
+  border-color: var(--border-default);
+  opacity: 1;
 }
 
-.api-fedex-card-03 .api-fedex-num,
-.api-fedex-card-04 .api-fedex-num {
-  background: rgba(148, 163, 184, 0.1);
-  color: #64748b;
+.api-fedex-card-support .api-fedex-num {
+  background: rgba(109, 40, 217, 0.09);
+  color: #5b21b6;
 }
 
 .api-fedex-num {
@@ -9294,7 +9371,33 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 @media (max-width: 640px) {
-  .api-fedex-card-01 {
+  .api-fedex-flow {
+    gap: 8px;
+  }
+
+  .api-fedex-flow-node {
+    width: 104px;
+    padding: 10px;
+  }
+
+  .api-fedex-flow-arrow {
+    font-size: 26px;
+  }
+
+  .api-fedex-benefits {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .api-fedex-benefits > div {
+    padding: 0;
+  }
+
+  .api-fedex-benefits > div + div {
+    border-left: 0;
+  }
+
+  .api-fedex-card-primary {
     grid-column: auto;
     padding: 24px 18px;
   }
