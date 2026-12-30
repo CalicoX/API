@@ -9458,6 +9458,10 @@ html.is-reduce-fx .api-ai-shell {
 
 @media (max-width: 640px) {
   .api-fedex-card-primary {
+    background:
+      radial-gradient(92% 58% at 50% 104%, rgba(126, 63, 255, 0.16), transparent 72%),
+      radial-gradient(82% 52% at 50% 92%, rgba(74, 144, 255, 0.18), transparent 72%),
+      linear-gradient(180deg, #fbfdff 0%, #ffffff 58%, #f3f5ff 100%);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -9467,6 +9471,15 @@ html.is-reduce-fx .api-ai-shell {
 
   .api-fedex-card-primary .api-fedex-card-body {
     width: 100%;
+  }
+
+  .api-fedex-card-primary::after {
+    left: 50%;
+    top: auto;
+    bottom: -156px;
+    width: 430px;
+    height: 430px;
+    transform: translateX(-50%);
   }
 
   .api-fedex-flow {
