@@ -9040,7 +9040,7 @@ html.is-reduce-fx .api-ai-shell {
   grid-column: 1 / -1;
   padding: clamp(32px, 4vw, 52px) clamp(28px, 4vw, 56px);
   position: relative;
-  overflow: visible;
+  overflow: hidden;
   isolation: isolate;
   border-color: rgba(91, 79, 255, 0.1);
   background:

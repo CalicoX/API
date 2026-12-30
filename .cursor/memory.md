@@ -275,6 +275,8 @@ Agent 开场必读；有新决策就改这一页。下面「日志」由 stop ho
 
 - 2026-12-17 Land the Integration Together 宽屏优化：收紧标题到价格卡间距，五张卡统一内边距与价格/额度节奏，Custom 二维码缩至 116px 并限制说明宽度。
 
+- 2026-12-17 FedEx 背景溢出修正：主卡 `.api-fedex-card-primary` 强制 `overflow: hidden`，圆环底纹和描边动画都裁切在卡片边界内。
+
 ## 未完成
 
 - 2026-08-14 先停在这里。
