@@ -4716,7 +4716,7 @@
   border: 1px solid rgba(15, 23, 42, 0.1);
   background: #fff;
   transform: translate(-50%, -50%);
-  overflow: hidden;
+  overflow: visible;
   isolation: isolate;
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.9),
@@ -9056,9 +9056,9 @@ html.is-reduce-fx .api-ai-shell {
   content: "";
   position: absolute;
   z-index: -1;
-  inset: 5px;
-  border: 3px solid rgba(123, 145, 255, 0.14);
-  border-radius: calc(var(--radius-lg) - 5px);
+  inset: -3px;
+  border: 3px solid rgba(123, 145, 255, 0.15);
+  border-radius: calc(var(--radius-lg) + 3px);
   box-shadow: 0 0 0 0 rgba(123, 145, 255, 0.18);
   pointer-events: none;
   animation: api-fedex-card-pulse 3.8s ease-out infinite;
@@ -9067,16 +9067,16 @@ html.is-reduce-fx .api-ai-shell {
 @keyframes api-fedex-card-pulse {
   0% {
     opacity: 0;
-    transform: scale(0.985);
-    box-shadow: inset 0 0 0 0 rgba(123, 145, 255, 0.18);
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(123, 145, 255, 0.18);
   }
   18% {
     opacity: 0.82;
   }
   72%, 100% {
     opacity: 0;
-    transform: scale(1);
-    box-shadow: inset 0 0 0 12px rgba(123, 145, 255, 0);
+    transform: scale(1.006);
+    box-shadow: 0 0 0 5px rgba(123, 145, 255, 0);
   }
 }
 
