@@ -9195,6 +9195,21 @@ html.is-reduce-fx .api-ai-shell {
   min-width: 196px;
 }
 
+.api-fedex-cta-actions .api-fedex-btn-primary {
+  border: 1px solid #ff8c00;
+  background: #ff8c00;
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(255, 140, 0, 0.28);
+}
+
+.api-fedex-cta-actions .api-fedex-btn-primary:hover,
+.api-fedex-cta-actions .api-fedex-btn-primary:focus-visible {
+  background: #e97800;
+  border-color: #e97800;
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(255, 140, 0, 0.36);
+}
+
 .api-fedex-btn-secondary {
   font-family: inherit;
   border-width: 1px;

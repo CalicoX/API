@@ -183,7 +183,7 @@ export default function FedExOfficial() {
             </p>
           </div>
           <div className="api-fedex-cta-actions">
-            <button type="button" className="btn-switch on-dark">
+            <button type="button" className="btn-switch on-dark api-fedex-btn-primary">
               <span className="btn-switch-knob" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none">
                   <circle cx="5" cy="12" r="1.4" fill="currentColor" opacity="0.35" />

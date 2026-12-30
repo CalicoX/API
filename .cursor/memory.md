@@ -243,6 +243,8 @@ Agent 开场必读；有新决策就改这一页。下面「日志」由 stop ho
 
 - 2026-12-17 FedEx 区块按 Park 标注调整：删除「02 Officially Authorized & Trusted Data」卡，保留产品原文文件但不再渲染；「01 Near Real-Time Tracking Updates」改为整行主卡，蓝紫渐变和更大间距强化展示；「03 Proactive Exception Alerts」与「04 Upgraded Proof of Delivery (POD)」保留文案但降低透明度、边框和背景对比，作为辅助信息。
 
+- 2026-12-17 FedEx CTA：Contact Support 改为 17TRACK 橙色实心主按钮，使用品牌橙 `#ff8c00`，保留 Contact Sales 为次要描边按钮。
+
 ## 未完成
 
 - 2026-08-14 先停在这里。
