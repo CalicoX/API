@@ -9105,10 +9105,11 @@ html.is-reduce-fx .api-ai-shell {
     radial-gradient(36% 100% at 28% 108%, rgba(126, 63, 255, 0.12), transparent 74%),
     linear-gradient(135deg, #f8fbff 0%, #ffffff 48%, #eef4ff 100%);
   box-shadow: 0 18px 48px rgba(37, 99, 235, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  min-height: clamp(360px, 32vw, 540px);
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
   align-items: center;
-  column-gap: clamp(32px, 5vw, 88px);
+  column-gap: clamp(48px, 6vw, 88px);
 }
 
 .api-fedex-card-primary::before {
@@ -9175,8 +9176,9 @@ html.is-reduce-fx .api-ai-shell {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(18px, 3vw, 44px);
+  gap: clamp(18px, 3vw, 56px);
   width: 100%;
+  min-width: 0;
   margin: 0;
   padding: 4px 0;
 }
@@ -9184,22 +9186,24 @@ html.is-reduce-fx .api-ai-shell {
 .api-fedex-flow-node {
   display: grid;
   place-items: center;
-  width: clamp(150px, 18vw, 220px);
-  min-height: 118px;
-  padding: 18px 22px;
+  width: clamp(180px, 20vw, 300px);
+  flex: 1 1 0;
+  max-width: 300px;
+  min-height: clamp(132px, 14vw, 220px);
+  padding: clamp(18px, 2vw, 28px) clamp(18px, 2.2vw, 30px);
   border-radius: 24px;
   text-align: center;
   box-shadow: 0 10px 26px rgba(24, 48, 100, 0.12), inset 0 1px 0 rgba(255,255,255,.58);
 }
 
 .api-fedex-flow-node strong {
-  font-size: clamp(16px, 1.55vw, 22px);
+  font-size: clamp(17px, 2vw, 30px);
   line-height: 1.15;
   color: #fff;
 }
 
 .api-fedex-flow-node span {
-  font-size: clamp(13px, 1.05vw, 16px);
+  font-size: clamp(13px, 1.2vw, 20px);
   color: rgba(255,255,255,.82);
 }
 
@@ -9276,22 +9280,22 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 .api-fedex-benefits strong {
-  font-size: var(--fs-body);
+  font-size: clamp(16px, 1.4vw, 22px);
   color: var(--api-ink);
 }
 
 .api-fedex-benefits span {
-  font-size: var(--fs-small);
+  font-size: clamp(13px, 1.1vw, 17px);
   color: var(--api-muted);
 }
 
-.api-fedex-card-primary h3 {
-  font-size: clamp(21px, calc(18px + 0.65vw), 30px);
+.api-fedex-card-primary .api-fedex-card-body h3 {
+  font-size: clamp(22px, calc(20px + 0.75vw), 32px);
 }
 
-.api-fedex-card-primary p {
+.api-fedex-card-primary .api-fedex-card-body > p {
   max-width: 68ch;
-  font-size: clamp(14px, calc(12.8px + 0.28vw), 17px);
+  font-size: clamp(16px, calc(14px + 0.55vw), 23px);
 }
 
 .api-fedex-card-support {
@@ -9480,6 +9484,42 @@ html.is-reduce-fx .api-ai-shell {
 
   .api-fedex-card {
     padding: var(--space-5) 20px;
+  }
+
+  .api-fedex-card-primary {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: clamp(28px, 4vw, 44px);
+    min-height: 0;
+    text-align: center;
+  }
+
+  .api-fedex-card-primary .api-fedex-card-body {
+    width: 100%;
+  }
+
+  .api-fedex-card-primary .api-fedex-card-body > p {
+    margin-inline: auto;
+  }
+
+  .api-fedex-flow-wrap {
+    min-height: clamp(220px, 30vw, 320px);
+  }
+
+  .api-fedex-flow {
+    gap: clamp(12px, 3vw, 32px);
+  }
+
+  .api-fedex-flow-node {
+    width: clamp(140px, 30vw, 300px);
+    min-height: clamp(116px, 18vw, 188px);
+  }
+
+  .api-fedex-flow-node strong {
+    font-size: clamp(17px, 2.6vw, 30px);
+  }
+
+  .api-fedex-flow-node span {
+    font-size: clamp(13px, 1.8vw, 20px);
   }
 
   .api-fedex-cta {

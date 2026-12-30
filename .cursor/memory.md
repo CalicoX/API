@@ -319,6 +319,7 @@ Agent 开场必读；有新决策就改这一页。下面「日志」由 stop ho
 - Tracking data：质感已按参考图加软涟漪和玻璃圆。Park 再看。
 - 承运商卡已改成从上往下散开。Visibility / Dashboard 都已按真实产品页微调。
 - 2026-12-30 FedEx 320px 窄手机修正：`max-width: 360px` 规则移到 `max-width: 640px` 之后，确保流程两侧卡片按 `flex: 1` 收缩、箭头固定 28px，右侧 Real-Time Push 不再被裁切。
+- 2026-12-30 FedEx 主卡参考图调整：桌面流程区增加 flex 收缩约束和列间距，避免 Real-Time Push 遮住右侧文案；641–1024 改为流程在上、正文在下并居中，展示级标题和正文字号跟参考图对齐。
 
 ## 日志
 
