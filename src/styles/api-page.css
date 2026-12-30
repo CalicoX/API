@@ -9143,9 +9143,9 @@ html.is-reduce-fx .api-ai-shell {
   content: "";
   position: absolute;
   z-index: -1;
-  left: -8%;
+  left: -4%;
   top: 50%;
-  width: min(52%, 520px);
+  width: min(calc(52.5% - 20px), 520px);
   aspect-ratio: 1 / 1;
   height: auto;
   transform: translateY(-50%);
@@ -9529,8 +9529,8 @@ html.is-reduce-fx .api-ai-shell {
 
   .api-fedex-card-primary::after {
     left: 50%;
-    top: 58%;
-    width: 88%;
+    top: 70%;
+    width: 78%;
     aspect-ratio: 1 / 1;
     height: auto;
     transform: translate(-50%, -50%);
