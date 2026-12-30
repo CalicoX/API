@@ -9125,20 +9125,7 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 .api-fedex-card-primary::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  left: 50%;
-  top: 124%;
-  width: min(52%, 520px);
-  aspect-ratio: 1 / 1;
-  transform: translate(-50%, -50%);
-  border: 3px solid rgba(91, 79, 255, 0.14);
-  border-radius: 50%;
-  box-shadow:
-    0 0 0 24px rgba(74, 144, 255, 0.08),
-    0 0 0 48px rgba(126, 63, 255, 0.055);
-  pointer-events: none;
+  display: none;
 }
 
 @keyframes api-fedex-card-pulse {
@@ -9175,7 +9162,20 @@ html.is-reduce-fx .api-ai-shell {
 }
 
 .api-fedex-flow-wrap::before {
-  display: none;
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -10%;
+  top: 50%;
+  width: min(92%, 420px);
+  aspect-ratio: 1 / 1;
+  transform: translate(-50%, -50%);
+  border: 3px solid rgba(91, 79, 255, 0.16);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 24px rgba(74, 144, 255, 0.09),
+    0 0 0 48px rgba(126, 63, 255, 0.065);
+  pointer-events: none;
 }
 
 .api-fedex-flow {
@@ -9583,6 +9583,7 @@ html.is-reduce-fx .api-ai-shell {
   }
 
   .api-fedex-card-primary::after {
+    display: block;
     top: 94%;
     width: min(78%, 520px);
   }
