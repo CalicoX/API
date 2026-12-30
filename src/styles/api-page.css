@@ -9101,8 +9101,8 @@ html.is-reduce-fx .api-ai-shell {
   isolation: isolate;
   border-color: rgba(91, 79, 255, 0.1);
   background:
-    radial-gradient(48% 90% at 38% 94%, rgba(74, 144, 255, 0.24), transparent 72%),
-    radial-gradient(42% 82% at 68% 108%, rgba(126, 63, 255, 0.12), transparent 74%),
+    radial-gradient(42% 120% at 8% 8%, rgba(74, 144, 255, 0.24), transparent 72%),
+    radial-gradient(36% 100% at 28% 108%, rgba(126, 63, 255, 0.12), transparent 74%),
     linear-gradient(135deg, #f8fbff 0%, #ffffff 48%, #eef4ff 100%);
   box-shadow: 0 18px 48px rgba(37, 99, 235, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.9);
   min-height: clamp(360px, 32vw, 540px);
